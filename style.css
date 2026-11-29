@@ -228,3 +228,181 @@ section.menu-section#menu {
     font-size: .93rem;
   }
 }
+
+
+/* Flavory Kitchen mobile app download promotion */
+.app-download-section {
+  position: relative;
+  overflow: hidden;
+  padding: 76px 22px;
+  background: linear-gradient(120deg, #edf6ed 0%, #dcebdc 55%, #f7faf5 100%);
+}
+.app-download-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, .8fr);
+  align-items: center;
+  gap: 48px;
+}
+.app-download-copy { max-width: 650px; }
+.app-download-eyebrow {
+  display: inline-block;
+  color: #477b4d;
+  font-size: .76rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+  margin-bottom: 14px;
+}
+.app-download-copy h2 {
+  color: #183f2b;
+  font-size: clamp(2rem, 4.2vw, 3.35rem);
+  line-height: 1.12;
+  margin: 0 0 16px;
+}
+.app-download-copy > p {
+  color: #53695a;
+  font-size: 1.04rem;
+  line-height: 1.75;
+  max-width: 560px;
+  margin: 0 0 27px;
+}
+.app-download-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-bottom: 20px;
+}
+.app-store-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 185px;
+  padding: 12px 19px;
+  color: #fff;
+  background: #173f2b;
+  border: 1px solid #173f2b;
+  border-radius: 13px;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(23, 63, 43, .13);
+  transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+}
+.app-store-link:hover {
+  color: #fff;
+  background: #245a3c;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(23, 63, 43, .2);
+}
+.app-store-link > i { font-size: 2rem; width: 34px; text-align: center; }
+.app-store-link span { display: flex; flex-direction: column; line-height: 1.2; }
+.app-store-link small { font-size: .67rem; opacity: .85; }
+.app-store-link strong { font-size: 1.12rem; letter-spacing: .01em; }
+.app-download-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #42664a;
+  font-size: .88rem;
+  font-weight: 600;
+}
+.app-download-note i { color: #56875b; }
+.app-download-visual {
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.app-phone-frame {
+  width: 205px;
+  height: 345px;
+  padding: 10px;
+  border: 5px solid #193f2d;
+  border-radius: 34px;
+  background: #193f2d;
+  box-shadow: 0 24px 55px rgba(26, 65, 43, .24);
+  transform: rotate(5deg);
+}
+.app-phone-speaker {
+  width: 62px;
+  height: 7px;
+  border-radius: 8px;
+  background: #193f2d;
+  position: absolute;
+  top: 17px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+.app-phone-screen {
+  height: 100%;
+  border-radius: 22px;
+  background: linear-gradient(160deg, #fbfff9, #e2f0df);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 35px 13px 16px;
+  color: #1b4a30;
+}
+.app-phone-brand { font-size: 1.1rem; font-weight: 900; letter-spacing: .08em; }
+.app-phone-brand span { color: #6d9b62; }
+.app-phone-tagline { margin-top: 5px; font-size: .48rem; letter-spacing: .13em; color: #6b806c; }
+.app-phone-food {
+  width: 125px;
+  height: 125px;
+  border-radius: 50%;
+  margin: 23px 0 15px;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, #fff 0 48%, #c8dfc2 49% 100%);
+  color: #4f8956;
+  font-size: 3.5rem;
+}
+.app-phone-screen > strong { font-size: .9rem; }
+.app-phone-screen > span { margin-top: 6px; color: #6c806e; font-size: .58rem; }
+.app-phone-order {
+  margin-top: auto;
+  width: 100%;
+  border-radius: 9px;
+  padding: 11px 7px;
+  background: #1d5034;
+  color: #fff;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+}
+.app-phone-order i { margin-left: 5px; }
+.app-download-sticker {
+  position: absolute;
+  right: 3%;
+  bottom: 35px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 16px;
+  border-radius: 15px;
+  background: #fff;
+  color: #28563a;
+  box-shadow: 0 12px 30px rgba(26, 65, 43, .13);
+  font-size: .67rem;
+  font-weight: 800;
+  line-height: 1.25;
+  transform: rotate(-5deg);
+}
+.app-download-sticker i { font-size: 1.55rem; }
+@media (max-width: 760px) {
+  .app-download-section { padding: 52px 17px; }
+  .app-download-inner { grid-template-columns: 1fr; gap: 25px; }
+  .app-download-copy { text-align: center; margin: 0 auto; }
+  .app-download-actions { justify-content: center; }
+  .app-download-note { justify-content: center; }
+  .app-download-visual { min-height: 330px; }
+  .app-phone-frame { transform: rotate(3deg) scale(.92); }
+  .app-download-sticker { right: 4%; bottom: 20px; }
+}
+@media (max-width: 420px) {
+  .app-download-actions { flex-direction: column; align-items: stretch; }
+  .app-store-link { justify-content: center; }
+  .app-download-copy h2 { font-size: 2rem; }
+}
