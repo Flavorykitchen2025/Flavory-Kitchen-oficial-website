@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover Flavory Kitchen monthly meal subscriptions: weekday meals prepared fresh, with Essential and Full Experience plans.">
+  <title>Monthly Meal Plans | Flavory Kitchen &amp; Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo.svg">
+  <style>
+    :root{--forest:#17452d;--green:#2d7048;--mint:#e9f2e8;--cream:#fbf8ef;--ink:#24342a;--muted:#68766b;--gold:#d7b56d}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}
+    a{color:inherit}
+    .topbar{background:#fffdf8;border-bottom:1px solid #e7eadf}
+    .nav{max-width:1160px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--forest);font-weight:700;letter-spacing:.02em}
+    .brand img{width:58px;height:58px;object-fit:contain}
+    .brand span{display:block;font-size:.76rem;font-weight:500;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+    .links{display:flex;gap:22px;flex-wrap:wrap;font-size:.92rem;font-weight:600}
+    .links a{text-decoration:none;color:#3f5144}.links a:hover{color:var(--green)}
+    .hero{position:relative;overflow:hidden;padding:84px 24px 78px;background:radial-gradient(circle at 80% 10%,#d8e8d6 0,transparent 34%),linear-gradient(125deg,#f7f4e9,#e7f0e4)}
+    .hero-inner{max-width:1160px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px}
+    .eyebrow{display:inline-block;padding:8px 14px;border-radius:30px;background:#dcebdc;color:var(--forest);font-size:.75rem;font-weight:700;letter-spacing:.13em}
+    h1,h2,h3{font-family:'Playfair Display',Georgia,serif}
+    h1{max-width:680px;margin:20px 0 16px;color:var(--forest);font-size:clamp(2.8rem,6vw,5.2rem);line-height:1.02}
+    .hero p{max-width:590px;color:#58685c;font-size:1.08rem;line-height:1.8}
+    .hero-cta{display:inline-flex;margin-top:18px;padding:15px 24px;border-radius:999px;background:var(--forest);color:white;text-decoration:none;font-weight:700;box-shadow:0 10px 24px #17452d2b}
+    .hero-visual{position:relative;min-height:350px;border-radius:30px;background:linear-gradient(135deg,#194a30cc,#17452d44),url('assets/img-9673-1-jpeg') center/cover;box-shadow:0 24px 55px #263f2b24}
+    .hero-stamp{position:absolute;right:-16px;bottom:24px;padding:20px 24px;border-radius:18px;background:#fffdf6;color:var(--forest);box-shadow:0 14px 36px #263f2b25;font-weight:700}
+    .hero-stamp strong{display:block;font-family:'Playfair Display',serif;font-size:2rem}
+    .plans{max-width:1160px;margin:0 auto;padding:78px 24px 88px}
+    .section-heading{text-align:center;max-width:700px;margin:0 auto 42px}
+    .section-heading h2{margin:14px 0 10px;color:var(--forest);font-size:clamp(2.1rem,4vw,3.2rem)}
+    .section-heading p{margin:0;color:var(--muted);line-height:1.7}
+    .plan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;align-items:stretch}
+    .plan-card{position:relative;overflow:hidden;padding:34px;border:1px solid #dce6d9;border-radius:26px;background:#fff;box-shadow:0 18px 50px #23452d0c}
+    .plan-card.featured{border:2px solid var(--gold);background:linear-gradient(155deg,#fffef9,#f1f6ec)}
+    .plan-label{font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+    .plan-card h3{margin:12px 0 6px;color:var(--forest);font-size:2rem}
+    .price{display:flex;align-items:baseline;gap:8px;margin:20px 0 8px;color:var(--forest)}
+    .price strong{font-size:clamp(3rem,5vw,4.2rem);letter-spacing:-.06em;line-height:1}
+    .price span{color:var(--muted);font-weight:600}
+    .frequency{margin:0 0 24px;color:var(--muted);font-size:.95rem}
+    .plan-divider{height:1px;background:#e7ece3;margin:24px 0}
+    .includes{display:grid;gap:15px;margin:0;padding:0;list-style:none}
+    .includes li{display:flex;align-items:flex-start;gap:12px;line-height:1.55;color:#415347}
+    .check{display:grid;place-items:center;flex:0 0 24px;height:24px;border-radius:50%;background:#e7f1e5;color:var(--green);font-weight:800}
+    .plan-note{margin:24px 0 0;padding:14px 16px;border-radius:14px;background:#f6f8f2;color:#657267;font-size:.88rem;line-height:1.6}
+    .plan-button{display:flex;justify-content:center;margin-top:28px;padding:15px 18px;border-radius:999px;background:var(--forest);color:white;text-decoration:none;font-weight:700;transition:transform .2s,background .2s}
+    .plan-button:hover{transform:translateY(-2px);background:#27633e}
+    .featured .plan-button{background:#b58b3e}
+    .why{padding:64px 24px;background:var(--mint)}
+    .why-inner{max-width:1080px;margin:auto;text-align:center}
+    .why h2{margin:0 0 30px;color:var(--forest);font-size:2.3rem}
+    .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .benefit{padding:22px;border-radius:18px;background:#ffffffb8}
+    .benefit b{display:block;margin-bottom:8px;color:var(--forest)}
+    .benefit p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.6}
+    .closing{padding:72px 24px;text-align:center;background:var(--forest);color:white}
+    .closing h2{margin:0 0 12px;font-size:clamp(2rem,4vw,3rem)}
+    .closing p{margin:0 auto 24px;max-width:600px;color:#dce8dd;line-height:1.7}
+    .closing a{display:inline-block;padding:15px 26px;border-radius:999px;background:#fffdf6;color:var(--forest);text-decoration:none;font-weight:800}
+    footer{padding:22px;text-align:center;background:#103822;color:#d8e4d9;font-size:.85rem}
+    @media(max-width:800px){.hero-inner{grid-template-columns:1fr}.hero-visual{min-height:300px}.plan-grid{grid-template-columns:1fr}.benefits{grid-template-columns:1fr}.links{gap:12px;font-size:.82rem}}
+    @media(max-width:520px){.nav{align-items:flex-start;flex-direction:column;padding:14px 18px}.brand img{width:48px;height:48px}.hero{padding:58px 18px}.plans{padding:58px 16px}.plan-card{padding:26px 22px}.hero-stamp{right:10px;bottom:12px}.links{width:100%;justify-content:space-between}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="Flavory Kitchen logo"><div>FLAVORY KITCHEN<span>&amp; EVENTS</span></div></a>
+      <div class="links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="raw-food.html">Raw Food</a><a href="boxes.html">Boxes</a><a href="meal-plans.html">Meal Plans</a></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <span class="eyebrow">FLAVORY MONTHLY SUBSCRIPTIONS</span>
+          <h1>Good Food. Every Week.</h1>
+          <p>Make your weekdays easier with freshly prepared meals from Flavory Kitchen. Choose the plan that fits your day, and let us take care of the food.</p>
+          <a class="hero-cta" href="#plans">Explore Your Plan</a>
+        </div>
+        <div class="hero-visual" role="img" aria-label="Freshly prepared meals with vegetables and wholesome ingredients">
+          <div class="hero-stamp"><strong>Mon – Fri</strong>Made for your weekdays</div>
+        </div>
+      </div>
+    </section>
+    <section class="plans" id="plans">
+      <div class="section-heading">
+        <span class="eyebrow">TWO WAYS TO EAT WELL</span>
+        <h2>Choose Your Monthly Meal Plan</h2>
+        <p>Both subscriptions run five days a week, Monday to Friday.</p>
+      </div>
+      <div class="plan-grid">
+        <article class="plan-card">
+          <span class="plan-label">Everyday essentials</span>
+          <h3>Essential Plan</h3>
+          <div class="price"><strong>$200</strong><span>/ month</span></div>
+          <p class="frequency">A convenient weekday meal plan.</p>
+          <div class="plan-divider"></div>
+          <ul class="includes">
+            <li><span class="check">✓</span><span><strong>5 meals per week</strong></span></li>
+            <li><span class="check">✓</span><span>Monday to Friday</span></li>
+            <li><span class="check">✓</span><span>Freshly prepared by Flavory Kitchen</span></li>
+          </ul>
+          <p class="plan-note">A simple way to plan your weekday meals ahead.</p>
+          <a class="plan-button" href="https://wa.me/96170305029?text=Hello%20Flavory%20Kitchen%2C%20I%27m%20interested%20in%20the%20%24200%20Essential%20Monthly%20Meal%20Plan.">Subscribe to Essential</a>
+        </article>
+        <article class="plan-card featured">
+          <span class="plan-label">The complete weekday routine</span>
+          <h3>Full Experience</h3>
+          <div class="price"><strong>$400</strong><span>/ month</span></div>
+          <p class="frequency">More variety throughout your day.</p>
+          <div class="plan-divider"></div>
+          <ul class="includes">
+            <li><span class="check">✓</span><span><strong>Breakfast</strong> every weekday</span></li>
+            <li><span class="check">✓</span><span><strong>Lunch</strong> every weekday</span></li>
+            <li><span class="check">✓</span><span><strong>Dinner</strong> every weekday</span></li>
+            <li><span class="check">✓</span><span><strong>One snack or salad</strong> every weekday</span></li>
+            <li><span class="check">✓</span><span>5 days a week, Monday to Friday</span></li>
+          </ul>
+          <p class="plan-note">A complete daily selection, prepared fresh for your weekday routine.</p>
+          <a class="plan-button" href="https://wa.me/96170305029?text=Hello%20Flavory%20Kitchen%2C%20I%27m%20interested%20in%20the%20%24400%20Full%20Experience%20Monthly%20Meal%20Plan.">Subscribe to Full Experience</a>
+        </article>
+      </div>
+    </section>
+    <section class="why">
+      <div class="why-inner">
+        <h2>Your Week, Made Easier</h2>
+        <div class="benefits">
+          <div class="benefit"><b>Freshly prepared</b><p>Meals made by Flavory Kitchen with care and attention.</p></div>
+          <div class="benefit"><b>Weekday convenience</b><p>Plan your meals from Monday through Friday.</p></div>
+          <div class="benefit"><b>Easy to subscribe</b><p>Message us directly on WhatsApp to arrange your plan.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="closing">
+      <h2>Ready to Make It a Flavory Month?</h2>
+      <p>Message us to ask about the plans, delivery arrangements and your preferred start date.</p>
+      <a href="https://wa.me/96170305029?text=Hello%20Flavory%20Kitchen%2C%20I%27d%20like%20to%20know%20more%20about%20the%20monthly%20meal%20subscriptions.">WhatsApp 70305029</a>
+    </section>
+  </main>
+  <footer>© 2026 Flavory Kitchen &amp; Events · We deliver all over Beirut</footer>
+</body>
+</html>
