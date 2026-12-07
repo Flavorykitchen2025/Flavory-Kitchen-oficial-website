@@ -1,0 +1,33 @@
+/* Christmas & New Year homepage feature */
+.holiday-menu-section,
+.holiday-menu-section * { box-sizing: border-box; }
+.holiday-menu-section {
+  width: 100%;
+  padding: clamp(42px, 6vw, 78px) 18px;
+  background: radial-gradient(circle at 8% 12%, rgba(155,42,45,.07), transparent 26%), linear-gradient(135deg,#fffaf2 0%,#f7efe4 55%,#fffaf3 100%);
+  color: #542a28;
+  overflow: hidden;
+}
+.holiday-menu-inner { width: 100%; max-width: 1120px; margin: 0 auto; }
+.holiday-menu-heading { text-align: center; max-width: 760px; margin: 0 auto 34px; }
+.holiday-menu-eyebrow { display: inline-block; color: #8e292c; font-size: .75rem; font-weight: 800; letter-spacing: .2em; margin-bottom: 12px; }
+.holiday-menu-heading h2 { color: #8e292c; font-family: Georgia,serif; font-size: clamp(2rem,5vw,3.5rem); font-weight: 500; line-height: 1.12; margin: 0 0 13px; }
+.holiday-menu-heading p { color: #70514b; font-size: 1rem; line-height: 1.7; margin: 0; }
+.holiday-menu-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 26px; align-items: start; }
+.holiday-menu-card { min-width: 0; overflow: hidden; background: rgba(255,255,255,.88); border: 1px solid rgba(142,41,44,.16); border-radius: 20px; box-shadow: 0 16px 40px rgba(83,42,36,.10); }
+.holiday-menu-art { padding: 14px; background: #fffaf3; }
+.holiday-menu-art img { display: block; width: 100%; height: auto; max-height: 680px; object-fit: contain; border-radius: 10px; }
+.holiday-menu-card-copy { padding: 22px 24px 26px; text-align: center; }
+.holiday-menu-label { color: #9b3a39; font-size: .7rem; font-weight: 800; letter-spacing: .16em; }
+.holiday-menu-card-copy h3 { margin: 8px 0 4px; color: #702b2b; font: 500 clamp(1.35rem,3vw,1.8rem)/1.2 Georgia,serif; }
+.holiday-menu-price { color: #8e292c; font-size: 1.7rem; font-weight: 700; margin: 8px 0 18px; }
+.holiday-menu-price span { color: #876d65; font-size: .88rem; font-weight: 400; }
+.holiday-menu-whatsapp { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 12px 22px; border-radius: 999px; background: #237447; color: #fff !important; text-decoration: none !important; font-size: .92rem; font-weight: 700; transition: background .2s ease,transform .2s ease; }
+.holiday-menu-whatsapp:hover { background: #185b36; transform: translateY(-2px); }
+.holiday-menu-whatsapp i { font-size: 1.2rem; }
+.holiday-menu-footnote { margin: 25px auto 0; color: #80665e; font-size: .88rem; line-height: 1.6; text-align: center; }
+@media (max-width: 720px) {
+  .holiday-menu-grid { grid-template-columns: 1fr; gap: 22px; max-width: 520px; margin: 0 auto; }
+  .holiday-menu-card-copy { padding: 19px 16px 22px; }
+  .holiday-menu-art { padding: 10px; }
+}
