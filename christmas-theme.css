@@ -44,3 +44,100 @@ footer {
   #fk-christmas-snow { display: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* Visible festive details: illuminated garland, ornaments and seasonal header accents */
+.hero, header.topbar, .topbar, body {
+  --fk-light-red: #e87568;
+  --fk-light-gold: #f6d77e;
+  --fk-light-green: #8fc9a1;
+}
+.hero, header.topbar, .topbar {
+  position: relative;
+  isolation: isolate;
+}
+.hero::before, header.topbar::before, .topbar::before {
+  content: "";
+  position: absolute;
+  z-index: 8;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 22px;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at center, rgba(255,255,255,.65) 0 1px, transparent 2px) 0 0 / 42px 18px repeat-x,
+    radial-gradient(circle, var(--fk-light-red) 0 3px, rgba(232,117,104,.28) 4px, transparent 8px) 10px 8px / 84px 22px repeat-x,
+    radial-gradient(circle, var(--fk-light-gold) 0 3px, rgba(246,215,126,.26) 4px, transparent 8px) 52px 8px / 84px 22px repeat-x,
+    radial-gradient(circle, var(--fk-light-green) 0 3px, rgba(143,201,161,.25) 4px, transparent 8px) 94px 8px / 84px 22px repeat-x,
+    linear-gradient(180deg, rgba(216,187,122,.5), rgba(216,187,122,0) 2px, transparent);
+  filter: drop-shadow(0 1px 5px rgba(246,215,126,.28));
+  animation: fk-garland-glow 3.8s ease-in-out infinite alternate;
+}
+.hero::after, header.topbar::after, .topbar::after {
+  content: "✦  MERRY CHRISTMAS  ✦";
+  position: absolute;
+  z-index: 9;
+  top: 27px;
+  right: clamp(14px, 4vw, 56px);
+  pointer-events: none;
+  color: #f4d991;
+  font: 600 .65rem/1.2 'Poppins', 'DM Sans', sans-serif;
+  letter-spacing: .17em;
+  text-shadow: 0 0 7px rgba(246,215,126,.9), 0 0 17px rgba(246,215,126,.5);
+  opacity: .94;
+  animation: fk-text-twinkle 3s ease-in-out infinite;
+}
+.navbar, .nav, .topbar {
+  box-shadow: 0 5px 22px rgba(16,53,38,.08);
+}
+.navbar, .nav {
+  border-bottom: 1px solid rgba(216,187,122,.34);
+}
+.hero {
+  box-shadow: inset 0 0 90px rgba(16,53,38,.12);
+}
+.hero .hero-content, .hero .topbar, .hero .navbar {
+  position: relative;
+  z-index: 2;
+}
+.hero .hero-content .premium-tag, .hero .eyebrow {
+  text-shadow: 0 0 12px rgba(246,215,126,.25);
+}
+footer {
+  position: relative;
+  overflow: hidden;
+  background-image: linear-gradient(110deg, rgba(16,53,38,.97), rgba(24,65,45,.97)) !important;
+  box-shadow: inset 0 8px 28px rgba(216,187,122,.08);
+}
+footer::before {
+  content: "✧  ❄  ✧  ❄  ✧  ❄  ✧  ❄  ✧";
+  display: block;
+  margin: 0 auto 9px;
+  color: #e7ce91;
+  font-size: .95rem;
+  letter-spacing: .55em;
+  text-shadow: 0 0 10px rgba(246,215,126,.65);
+}
+@keyframes fk-garland-glow {
+  0%, 100% { opacity: .78; filter: drop-shadow(0 1px 4px rgba(246,215,126,.2)); }
+  50% { opacity: 1; filter: drop-shadow(0 1px 10px rgba(246,215,126,.58)); }
+}
+@keyframes fk-text-twinkle {
+  0%, 100% { opacity: .72; text-shadow: 0 0 5px rgba(246,215,126,.5); }
+  50% { opacity: 1; text-shadow: 0 0 9px rgba(246,215,126,1), 0 0 20px rgba(246,215,126,.65); }
+}
+@media (max-width: 700px) {
+  .hero::after, header.topbar::after, .topbar::after {
+    top: 26px;
+    right: 14px;
+    font-size: .55rem;
+    letter-spacing: .11em;
+  }
+  .hero::before, header.topbar::before, .topbar::before { height: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero::before, header.topbar::before, .topbar::before,
+  .hero::after, header.topbar::after, .topbar::after {
+    animation: none !important;
+  }
+}
