@@ -51,11 +51,11 @@ footer {
   --fk-light-gold: #f6d77e;
   --fk-light-green: #8fc9a1;
 }
-.hero, header.topbar, .topbar {
+.hero, header.topbar {
   position: relative;
   isolation: isolate;
 }
-.hero::before, header.topbar::before, .topbar::before {
+.hero::before, header.topbar::before {
   content: "";
   position: absolute;
   z-index: 8;
@@ -73,7 +73,7 @@ footer {
   filter: drop-shadow(0 1px 5px rgba(246,215,126,.28));
   animation: fk-garland-glow 3.8s ease-in-out infinite alternate;
 }
-.hero::after, header.topbar::after, .topbar::after {
+.hero::after, header.topbar::after {
   content: "✦  MERRY CHRISTMAS  ✦";
   position: absolute;
   z-index: 9;
@@ -127,17 +127,17 @@ footer::before {
   50% { opacity: 1; text-shadow: 0 0 9px rgba(246,215,126,1), 0 0 20px rgba(246,215,126,.65); }
 }
 @media (max-width: 700px) {
-  .hero::after, header.topbar::after, .topbar::after {
+  .hero::after, header.topbar::after {
     top: 26px;
     right: 14px;
     font-size: .55rem;
     letter-spacing: .11em;
   }
-  .hero::before, header.topbar::before, .topbar::before { height: 18px; }
+  .hero::before, header.topbar::before { height: 18px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .hero::before, header.topbar::before, .topbar::before,
-  .hero::after, header.topbar::after, .topbar::after {
+  .hero::before, header.topbar::before,
+  .hero::after, header.topbar::after {
     animation: none !important;
   }
 }
