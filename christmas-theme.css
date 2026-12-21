@@ -1,0 +1,46 @@
+/* Flavory Kitchen — seasonal Christmas theme (Dec 2026) */
+:root {
+  --fk-christmas-forest: #174b35;
+  --fk-christmas-deep: #103526;
+  --fk-christmas-gold: #d8bb7a;
+  --fk-christmas-red: #963c3b;
+}
+html { scroll-behavior: smooth; }
+body { position: relative; }
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  pointer-events: none;
+  border: 0 solid rgba(216,187,122,.18);
+  box-shadow: inset 0 0 55px rgba(16,53,38,.055);
+}
+#fk-christmas-snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 9997;
+  pointer-events: none;
+  display: block;
+}
+header, .hero, .navbar, .topbar {
+  border-bottom-color: rgba(216,187,122,.32);
+}
+.nav-links a:hover, .links a:hover, .category-nav a:hover {
+  color: var(--fk-christmas-forest);
+}
+button, .btn, .holiday-menu-whatsapp, .hero-cta, .meal-plans-teaser-btn {
+  transition: filter .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.btn:hover, .holiday-menu-whatsapp:hover, .hero-cta:hover, .meal-plans-teaser-btn:hover {
+  filter: brightness(1.08);
+}
+footer {
+  border-top: 2px solid rgba(216,187,122,.5);
+}
+@media (prefers-reduced-motion: reduce) {
+  #fk-christmas-snow { display: none !important; }
+  html { scroll-behavior: auto; }
+}
