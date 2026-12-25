@@ -13,7 +13,8 @@
 .holiday-menu-eyebrow { display: inline-block; color: #8e292c; font-size: .75rem; font-weight: 800; letter-spacing: .2em; margin-bottom: 12px; }
 .holiday-menu-heading h2 { color: #8e292c; font-family: Georgia,serif; font-size: clamp(2rem,5vw,3.5rem); font-weight: 500; line-height: 1.12; margin: 0 0 13px; }
 .holiday-menu-heading p { color: #70514b; font-size: 1rem; line-height: 1.7; margin: 0; }
-.holiday-menu-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 26px; align-items: start; }
+.holiday-menu-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; align-items: start; }
+@media (max-width: 980px) and (min-width: 721px) { .holiday-menu-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 .holiday-menu-card { min-width: 0; overflow: hidden; background: rgba(255,255,255,.88); border: 1px solid rgba(142,41,44,.16); border-radius: 20px; box-shadow: 0 16px 40px rgba(83,42,36,.10); }
 .holiday-menu-art { padding: 14px; background: #fffaf3; }
 .holiday-menu-art img { display: block; width: 100%; height: auto; max-height: 680px; object-fit: contain; border-radius: 10px; }
