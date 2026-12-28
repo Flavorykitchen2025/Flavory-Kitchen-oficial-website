@@ -172,3 +172,157 @@ footer::before {
   html { scroll-behavior: auto; }
   #fk-newyear-fireworks { display: none !important; }
 }
+
+
+/* Shared New Year 2027 styling for every inner page. */
+body > .hero,
+body > .topbar,
+body > main,
+body > footer {
+  position: relative;
+  z-index: 2;
+}
+body {
+  color: var(--fk-ny-cream);
+  background-color: var(--fk-ny-midnight) !important;
+}
+main {
+  color: var(--fk-ny-cream);
+}
+main .intro h2,
+main .section-heading h2,
+main h2,
+main h3 {
+  color: var(--fk-ny-gold) !important;
+}
+main .intro p,
+main .section-heading p,
+main .note,
+main .unit-note {
+  color: rgba(255,248,233,.78) !important;
+}
+.category-nav {
+  border-color: rgba(245,213,139,.35) !important;
+  background: rgba(7,20,38,.94) !important;
+  box-shadow: 0 12px 32px rgba(0,0,0,.24) !important;
+  backdrop-filter: blur(12px);
+}
+.category-nav a {
+  color: var(--fk-ny-cream) !important;
+}
+.category-nav a:hover,
+.category-nav a:focus-visible {
+  color: #071426 !important;
+  background: var(--fk-ny-gold) !important;
+}
+.menu-card,
+.category,
+.plan-card,
+.benefit,
+.hero-stamp {
+  color: var(--fk-ny-cream) !important;
+  border-color: rgba(245,213,139,.30) !important;
+  background: linear-gradient(145deg, rgba(18,43,72,.96), rgba(7,20,38,.96)) !important;
+  box-shadow: 0 16px 42px rgba(0,0,0,.25), inset 0 1px rgba(255,255,255,.035) !important;
+}
+.menu-card h2,
+.category h2,
+.plan-card h3,
+.benefit b,
+.hero-stamp,
+.section-heading h2 {
+  color: var(--fk-ny-gold) !important;
+}
+.menu-list li {
+  border-bottom-color: rgba(245,213,139,.17) !important;
+}
+.menu-list strong,
+.item-name,
+.includes li {
+  color: var(--fk-ny-cream) !important;
+}
+.menu-subtext,
+.menu-note,
+.menu-footer-line,
+.plan-note,
+.frequency,
+.price span,
+.benefit p {
+  color: rgba(255,248,233,.72) !important;
+}
+.price,
+.item-price,
+.plan-label,
+.rule {
+  color: var(--fk-ny-gold) !important;
+}
+.rule,
+.plan-divider {
+  background: rgba(245,213,139,.58) !important;
+}
+.menu-footer-line,
+.note,
+.unit-note,
+.plan-note {
+  border: 1px solid rgba(245,213,139,.24) !important;
+  background: rgba(245,213,139,.075) !important;
+}
+.plan-card.featured {
+  border-color: rgba(245,213,139,.75) !important;
+  background: linear-gradient(145deg, rgba(29,57,86,.98), rgba(9,24,43,.98)) !important;
+}
+.check {
+  color: #071426 !important;
+  background: var(--fk-ny-gold) !important;
+}
+.plan-button,
+.hero-cta {
+  color: #071426 !important;
+  background: linear-gradient(135deg, #f5d58b, #c89a4a) !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,.22) !important;
+}
+.plan-button:hover,
+.hero-cta:hover {
+  background: linear-gradient(135deg, #ffe7ad, #d6ad60) !important;
+}
+.why {
+  background: linear-gradient(145deg, #102b4b, #071426) !important;
+}
+.closing {
+  color: var(--fk-ny-cream) !important;
+  background: linear-gradient(135deg, #102b4b, #071426) !important;
+  border-top: 1px solid rgba(245,213,139,.24);
+}
+.closing a {
+  color: #071426 !important;
+  background: var(--fk-ny-gold) !important;
+}
+.topbar {
+  background: rgba(5,15,29,.92) !important;
+  border-bottom: 1px solid rgba(245,213,139,.38) !important;
+}
+.topbar .brand,
+.topbar .links a,
+.topbar .back {
+  color: var(--fk-ny-cream) !important;
+}
+.topbar .links a:hover,
+.topbar .back:hover {
+  color: var(--fk-ny-gold) !important;
+}
+.hero .eyebrow,
+.hero .premium-tag {
+  color: var(--fk-ny-gold) !important;
+}
+.hero .hero-visual {
+  border: 1px solid rgba(245,213,139,.4);
+  box-shadow: 0 20px 55px rgba(0,0,0,.35);
+}
+body > main:has(.brand) {
+  border: 1px solid rgba(245,213,139,.35);
+  background: linear-gradient(145deg, rgba(16,43,75,.94), rgba(7,20,38,.94)) !important;
+}
+footer {
+  color: rgba(255,248,233,.85) !important;
+  background: #071426 !important;
+}
